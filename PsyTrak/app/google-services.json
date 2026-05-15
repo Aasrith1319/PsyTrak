@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "763880735955",
+    "project_id": "psytrak-d428f",
+    "storage_bucket": "psytrak-d428f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:763880735955:android:1edaeabcf1c6e2d2ca8026",
+        "android_client_info": {
+          "package_name": "com.psytrak.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCCRZTeFbmSFWA0ENfGwG257ffxRDn5GSk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

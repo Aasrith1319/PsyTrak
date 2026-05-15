@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/dashboardFragment">
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.psytrak.app.ui.dashboard.DashboardFragment"
+        android:label="Dashboard" />
+
+    <fragment
+        android:id="@+id/analyticsFragment"
+        android:name="com.psytrak.app.ui.analytics.AnalyticsFragment"
+        android:label="Analytics" />
+
+    <fragment
+        android:id="@+id/moodFragment"
+        android:name="com.psytrak.app.ui.mood.MoodFragment"
+        android:label="Mood" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.psytrak.app.ui.profile.ProfileFragment"
+        android:label="Profile" />
+
+    <fragment
+        android:id="@+id/breathingFragment"
+        android:name="com.psytrak.app.ui.breathing.BreathingFragment"
+        android:label="Breathing" />
+
+    <fragment
+        android:id="@+id/journalFragment"
+        android:name="com.psytrak.app.ui.journal.JournalFragment"
+        android:label="Journal" />
+
+    <fragment
+        android:id="@+id/resourcesFragment"
+        android:name="com.psytrak.app.ui.resources.ResourcesFragment"
+        android:label="Resources" />
+
+    <fragment
+        android:id="@+id/habitFragment"
+        android:name="com.psytrak.app.ui.habit.HabitFragment"
+        android:label="Habits" />
+
+</navigation>

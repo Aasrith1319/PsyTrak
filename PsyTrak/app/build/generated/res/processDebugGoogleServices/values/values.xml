@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">763880735955</string>
+    <string name="google_api_key" translatable="false">AIzaSyCCRZTeFbmSFWA0ENfGwG257ffxRDn5GSk</string>
+    <string name="google_app_id" translatable="false">1:763880735955:android:1edaeabcf1c6e2d2ca8026</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCCRZTeFbmSFWA0ENfGwG257ffxRDn5GSk</string>
+    <string name="google_storage_bucket" translatable="false">psytrak-d428f.firebasestorage.app</string>
+    <string name="project_id" translatable="false">psytrak-d428f</string>
+</resources>

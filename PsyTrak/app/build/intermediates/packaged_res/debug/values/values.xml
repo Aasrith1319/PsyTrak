@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="bottomNavActive">#7C4DFF</color>
+    <color name="bottomNavBackground">#0D1117</color>
+    <color name="bottomNavInactive">#484F58</color>
+    <color name="cardTintBlue">#1A448AFF</color>
+    <color name="cardTintCyan">#1A00E5FF</color>
+    <color name="cardTintGreen">#1A00E676</color>
+    <color name="cardTintOrange">#1AFFAB40</color>
+    <color name="cardTintPurple">#1A7C4DFF</color>
+    <color name="cardTintRed">#1AFF5252</color>
+    <color name="colorBackground">#0D1117</color>
+    <color name="colorBackgroundDark">#0D1117</color>
+    <color name="colorDivider">#21262D</color>
+    <color name="colorError">#FF5252</color>
+    <color name="colorHealthy">#00E676</color>
+    <color name="colorHighConcern">#FF5252</color>
+    <color name="colorMildConcern">#FFAB40</color>
+    <color name="colorModerateConcern">#FF6E40</color>
+    <color name="colorOnBackground">#F0F6FC</color>
+    <color name="colorOnBackgroundDark">#F0F6FC</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorOnSecondary">#000000</color>
+    <color name="colorOnSurface">#F0F6FC</color>
+    <color name="colorOnSurfaceDark">#F0F6FC</color>
+    <color name="colorPrimary">#7C4DFF</color>
+    <color name="colorPrimaryDark">#651FFF</color>
+    <color name="colorPrimaryLight">#B388FF</color>
+    <color name="colorSecondary">#00E5FF</color>
+    <color name="colorSecondaryText">#8B949E</color>
+    <color name="colorSuccess">#00E676</color>
+    <color name="colorSurface">#161B22</color>
+    <color name="colorSurfaceDark">#161B22</color>
+    <color name="colorSurfaceElevated">#1C2333</color>
+    <color name="colorWarning">#FFAB40</color>
+    <color name="gradientEnd">#448AFF</color>
+    <color name="gradientStart">#7C4DFF</color>
+    <color name="gradientWarm">#FF6E40</color>
+    <color name="splashEnd">#0D1117</color>
+    <color name="splashStart">#1A0533</color>
+    <string name="analytics">Analytics</string>
+    <string name="app_name">PsyTrak</string>
+    <string name="app_tagline">Your Mental Wellness Companion</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="email">Email Address</string>
+    <string name="error_email_required">Email is required</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_name_required">Name is required</string>
+    <string name="error_password_required">Password is required</string>
+    <string name="error_password_short">Password must be at least 6 characters</string>
+    <string name="error_passwords_no_match">Passwords don\'t match</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="full_name">Full Name</string>
+    <string name="gcm_defaultSenderId" translatable="false">763880735955</string>
+    <string name="google_api_key" translatable="false">AIzaSyCCRZTeFbmSFWA0ENfGwG257ffxRDn5GSk</string>
+    <string name="google_app_id" translatable="false">1:763880735955:android:1edaeabcf1c6e2d2ca8026</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCCRZTeFbmSFWA0ENfGwG257ffxRDn5GSk</string>
+    <string name="google_storage_bucket" translatable="false">psytrak-d428f.firebasestorage.app</string>
+    <string name="grant_permission">Grant Permission</string>
+    <string name="how_are_you">How are you feeling?</string>
+    <string name="login">Sign In</string>
+    <string name="logout">Sign Out</string>
+    <string name="mood_anxious">Anxious</string>
+    <string name="mood_happy">Happy</string>
+    <string name="mood_neutral">Neutral</string>
+    <string name="mood_note_hint">Add a note (optional)</string>
+    <string name="mood_sad">Sad</string>
+    <string name="mood_saved">Mood saved! ✅</string>
+    <string name="mood_streak">Day Streak</string>
+    <string name="mood_stressed">Stressed</string>
+    <string name="notif_mood_title">Time to log your mood! 😊</string>
+    <string name="notif_screen_title">📱 Screen time alert</string>
+    <string name="notif_summary_title">📊 Weekly summary ready</string>
+    <string name="password">Password</string>
+    <string name="permission_title">Usage Access Required</string>
+    <string name="project_id" translatable="false">psytrak-d428f</string>
+    <string name="recommendations">Recommendations</string>
+    <string name="register">Create Account</string>
+    <string name="save_mood">Save Mood</string>
+    <string name="screen_time">Screen Time</string>
+    <string name="send_reset">Send Reset Email</string>
+    <string name="skip">Skip for now</string>
+    <string name="todays_score">Today\'s Score</string>
+    <string name="top_apps">Top Apps Today</string>
+    <string name="trend_7days">7-Day Wellness Trend</string>
+    <string name="weekly_avg">Weekly Average</string>
+    <string name="wellness_score">Wellness Score</string>
+    <style name="PsyTrak.Button" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/colorPrimary</item>
+        <item name="cornerRadius">16dp</item>
+        <item name="android:textColor">@color/colorOnPrimary</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0.01</item>
+    </style>
+    <style name="PsyTrak.Button.Outlined" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="strokeColor">@color/colorPrimary</item>
+        <item name="cornerRadius">16dp</item>
+        <item name="android:textColor">@color/colorPrimary</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="rippleColor">@color/cardTintPurple</item>
+    </style>
+    <style name="PsyTrak.Card" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">@color/colorSurfaceElevated</item>
+        <item name="cardCornerRadius">20dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="strokeColor">@color/colorDivider</item>
+    </style>
+    <style name="PsyTrak.TextInput" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/colorPrimary</item>
+        <item name="hintTextColor">@color/colorSecondaryText</item>
+        <item name="android:textColorHint">@color/colorSecondaryText</item>
+        <item name="boxBackgroundColor">@color/colorSurfaceElevated</item>
+        <item name="boxCornerRadiusTopStart">14dp</item>
+        <item name="boxCornerRadiusTopEnd">14dp</item>
+        <item name="boxCornerRadiusBottomStart">14dp</item>
+        <item name="boxCornerRadiusBottomEnd">14dp</item>
+    </style>
+    <style name="Theme.PsyTrak" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorSecondary</item>
+        <item name="colorSecondary">@color/colorSecondary</item>
+        <item name="android:colorBackground">@color/colorBackground</item>
+        <item name="colorSurface">@color/colorSurface</item>
+        <item name="colorError">@color/colorError</item>
+        <item name="android:windowBackground">@color/colorBackground</item>
+        <item name="android:statusBarColor" ns1:targetApi="l">@color/colorBackground</item>
+        <item name="android:navigationBarColor">@color/colorBackground</item>
+        <item name="android:windowLightStatusBar" ns1:targetApi="m">false</item>
+
+        
+        <item name="android:textColorPrimary">@color/colorOnBackground</item>
+        <item name="android:textColorSecondary">@color/colorSecondaryText</item>
+
+        
+        <item name="boxStrokeColor">@color/colorPrimary</item>
+        <item name="hintTextColor">@color/colorSecondaryText</item>
+
+        
+        <item name="materialButtonStyle">@style/PsyTrak.Button</item>
+        <item name="materialButtonOutlinedStyle">@style/PsyTrak.Button.Outlined</item>
+
+        
+        <item name="colorControlActivated">@color/colorPrimary</item>
+
+        
+        <item name="materialCardViewStyle">@style/PsyTrak.Card</item>
+    </style>
+    <style name="Theme.PsyTrak.Splash" parent="Theme.PsyTrak">
+        <item name="android:windowBackground">@color/splashStart</item>
+        <item name="android:statusBarColor">@color/splashStart</item>
+        <item name="android:navigationBarColor">@color/splashStart</item>
+    </style>
+</resources>

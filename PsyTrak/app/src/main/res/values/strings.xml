@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PsyTrak</string>
+    <string name="app_tagline">Your Mental Wellness Companion</string>
+
+    <!-- Auth -->
+    <string name="login">Sign In</string>
+    <string name="register">Create Account</string>
+    <string name="logout">Sign Out</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="email">Email Address</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="full_name">Full Name</string>
+    <string name="send_reset">Send Reset Email</string>
+
+    <!-- Dashboard -->
+    <string name="wellness_score">Wellness Score</string>
+    <string name="todays_score">Today\'s Score</string>
+    <string name="screen_time">Screen Time</string>
+    <string name="top_apps">Top Apps Today</string>
+    <string name="recommendations">Recommendations</string>
+    <string name="mood_streak">Day Streak</string>
+
+    <!-- Mood -->
+    <string name="how_are_you">How are you feeling?</string>
+    <string name="mood_happy">Happy</string>
+    <string name="mood_neutral">Neutral</string>
+    <string name="mood_sad">Sad</string>
+    <string name="mood_stressed">Stressed</string>
+    <string name="mood_anxious">Anxious</string>
+    <string name="save_mood">Save Mood</string>
+    <string name="mood_note_hint">Add a note (optional)</string>
+    <string name="mood_saved">Mood saved! ✅</string>
+
+    <!-- Analytics -->
+    <string name="analytics">Analytics</string>
+    <string name="weekly_avg">Weekly Average</string>
+    <string name="trend_7days">7-Day Wellness Trend</string>
+
+    <!-- Permissions -->
+    <string name="permission_title">Usage Access Required</string>
+    <string name="grant_permission">Grant Permission</string>
+    <string name="skip">Skip for now</string>
+
+    <!-- Notifications -->
+    <string name="notif_mood_title">Time to log your mood! 😊</string>
+    <string name="notif_screen_title">📱 Screen time alert</string>
+    <string name="notif_summary_title">📊 Weekly summary ready</string>
+
+    <!-- Errors -->
+    <string name="error_email_required">Email is required</string>
+    <string name="error_password_required">Password is required</string>
+    <string name="error_password_short">Password must be at least 6 characters</string>
+    <string name="error_passwords_no_match">Passwords don\'t match</string>
+    <string name="error_name_required">Name is required</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+</resources>

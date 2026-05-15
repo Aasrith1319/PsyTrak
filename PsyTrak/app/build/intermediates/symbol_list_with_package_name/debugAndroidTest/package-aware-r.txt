@@ -1,0 +1,3 @@
+com.psytrak.app.test
+style WhiteBackgroundDialogTheme
+style WhiteBackgroundTheme

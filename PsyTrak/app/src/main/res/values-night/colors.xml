@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Colors (Same as light mode) -->
+    <color name="colorPrimary">#5C6BC0</color>
+    <color name="colorPrimaryDark">#3949AB</color>
+    <color name="colorPrimaryLight">#9FA8DA</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+
+    <!-- Secondary -->
+    <color name="colorSecondary">#26A69A</color>
+    <color name="colorOnSecondary">#FFFFFF</color>
+
+    <!-- Background & Surface (Dark Mode Values) -->
+    <color name="colorBackground">#121212</color>
+    <color name="colorSurface">#1E1E1E</color>
+    <color name="colorOnBackground">#FFFFFF</color>
+    <color name="colorOnSurface">#EEEEEE</color>
+
+    <!-- Text -->
+    <color name="colorSecondaryText">#BDBDBD</color>
+    <color name="colorDivider">#424242</color>
+
+    <!-- Semantic -->
+    <color name="colorError">#CF6679</color>
+    <color name="colorSuccess">#43A047</color>
+    <color name="colorWarning">#FB8C00</color>
+
+    <!-- Risk Level Colors -->
+    <color name="colorHealthy">#81C784</color>
+    <color name="colorMildConcern">#FFD54F</color>
+    <color name="colorModerateConcern">#FFB74D</color>
+    <color name="colorHighConcern">#E57373</color>
+</resources>

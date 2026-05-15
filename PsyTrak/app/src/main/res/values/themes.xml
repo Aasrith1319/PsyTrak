@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.PsyTrak" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorSecondary</item>
+        <item name="colorSecondary">@color/colorSecondary</item>
+        <item name="android:colorBackground">@color/colorBackground</item>
+        <item name="colorSurface">@color/colorSurface</item>
+        <item name="colorError">@color/colorError</item>
+        <item name="android:windowBackground">@color/colorBackground</item>
+        <item name="android:statusBarColor" tools:targetApi="l">@color/colorBackground</item>
+        <item name="android:navigationBarColor">@color/colorBackground</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+
+        <!-- Text Colors -->
+        <item name="android:textColorPrimary">@color/colorOnBackground</item>
+        <item name="android:textColorSecondary">@color/colorSecondaryText</item>
+
+        <!-- TextInputLayout Styling -->
+        <item name="boxStrokeColor">@color/colorPrimary</item>
+        <item name="hintTextColor">@color/colorSecondaryText</item>
+
+        <!-- Button Styling -->
+        <item name="materialButtonStyle">@style/PsyTrak.Button</item>
+        <item name="materialButtonOutlinedStyle">@style/PsyTrak.Button.Outlined</item>
+
+        <!-- Switch -->
+        <item name="colorControlActivated">@color/colorPrimary</item>
+
+        <!-- Card -->
+        <item name="materialCardViewStyle">@style/PsyTrak.Card</item>
+    </style>
+
+    <style name="Theme.PsyTrak.Splash" parent="Theme.PsyTrak">
+        <item name="android:windowBackground">@color/splashStart</item>
+        <item name="android:statusBarColor">@color/splashStart</item>
+        <item name="android:navigationBarColor">@color/splashStart</item>
+    </style>
+
+    <!-- Button Styles -->
+    <style name="PsyTrak.Button" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/colorPrimary</item>
+        <item name="cornerRadius">16dp</item>
+        <item name="android:textColor">@color/colorOnPrimary</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0.01</item>
+    </style>
+
+    <style name="PsyTrak.Button.Outlined" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="strokeColor">@color/colorPrimary</item>
+        <item name="cornerRadius">16dp</item>
+        <item name="android:textColor">@color/colorPrimary</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="rippleColor">@color/cardTintPurple</item>
+    </style>
+
+    <!-- Card Style -->
+    <style name="PsyTrak.Card" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">@color/colorSurfaceElevated</item>
+        <item name="cardCornerRadius">20dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="strokeColor">@color/colorDivider</item>
+    </style>
+
+    <!-- TextInput Style -->
+    <style name="PsyTrak.TextInput" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/colorPrimary</item>
+        <item name="hintTextColor">@color/colorSecondaryText</item>
+        <item name="android:textColorHint">@color/colorSecondaryText</item>
+        <item name="boxBackgroundColor">@color/colorSurfaceElevated</item>
+        <item name="boxCornerRadiusTopStart">14dp</item>
+        <item name="boxCornerRadiusTopEnd">14dp</item>
+        <item name="boxCornerRadiusBottomStart">14dp</item>
+        <item name="boxCornerRadiusBottomEnd">14dp</item>
+    </style>
+
+</resources>

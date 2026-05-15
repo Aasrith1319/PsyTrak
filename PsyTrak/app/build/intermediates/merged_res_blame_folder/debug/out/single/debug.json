@@ -1,0 +1,258 @@
+[
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\mipmap-hdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\mipmap-hdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\drawable_ic_home.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\drawable\\ic_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\drawable-night_bg_glass_card.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\drawable-night\\bg_glass_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\drawable_ic_notification.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\drawable\\ic_notification.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\drawable_bg_mood_status.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\drawable\\bg_mood_status.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\layout_activity_permissions.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\layout\\activity_permissions.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\mipmap-xxxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\drawable_ic_check_circle_outline.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\drawable\\ic_check_circle_outline.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\drawable_bg_streak_badge.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\drawable\\bg_streak_badge.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\mipmap-xxhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\xml_file_paths.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\xml\\file_paths.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\drawable_ic_back.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\drawable\\ic_back.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\layout_item_score_history.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\layout\\item_score_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\drawable_bg_splash_gradient.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\drawable\\bg_splash_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\mipmap-mdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\mipmap-mdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\drawable_bg_breathing_circle.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\drawable\\bg_breathing_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\drawable_ic_analytics.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\drawable\\ic_analytics.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\mipmap-hdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\layout_item_achievement.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\layout\\item_achievement.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\layout_item_mood_history.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\layout\\item_mood_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\drawable_ic_arrow_forward.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\drawable\\ic_arrow_forward.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\layout_item_habit.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\layout\\item_habit.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\drawable_ic_profile.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\drawable\\ic_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\drawable_bg_mood_history_item.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\drawable\\bg_mood_history_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\drawable_bg_achievement_card.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\drawable\\bg_achievement_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\drawable_bg_goal_card.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\drawable\\bg_goal_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\drawable_ic_launcher_foreground_inset.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\drawable\\ic_launcher_foreground_inset.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\mipmap-xxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\layout_item_journal.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\layout\\item_journal.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\layout_item_recommendation.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\layout\\item_recommendation.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\drawable_bg_stat_card.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\drawable\\bg_stat_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\layout_fragment_habit.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\layout\\fragment_habit.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\layout_fragment_journal.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\layout\\fragment_journal.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\layout_fragment_resources.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\layout\\fragment_resources.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\layout_fragment_forgot_password.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\layout\\fragment_forgot_password.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\layout_fragment_profile.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\layout\\fragment_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\drawable_ic_mood.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\drawable\\ic_mood.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\mipmap-mdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\layout_fragment_login.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\layout\\fragment_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\drawable_bg_glass_card.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\drawable\\bg_glass_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\layout_fragment_register.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\layout\\fragment_register.xml"
+    },
+    {
+        "merged": "com.psytrak.app-merged_res-65:/layout_fragment_analytics.xml.flat",
+        "source": "com.psytrak.app-main-67:/layout/fragment_analytics.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\layout_fragment_dashboard.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\layout\\fragment_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\drawable_bg_breakdown_card.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\drawable\\bg_breakdown_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\drawable_bg_icon_circle.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\drawable\\bg_icon_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\drawable_ic_check_circle.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\drawable\\ic_check_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\drawable_ic_launcher_foreground.png.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\drawable\\ic_launcher_foreground.png"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\mipmap-xhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\drawable_bg_mood_selector.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\drawable\\bg_mood_selector.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\layout_fragment_analytics.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\layout\\fragment_analytics.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\layout_item_app_session.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\layout\\item_app_session.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\mipmap-xxxhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\layout_activity_auth.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\layout\\activity_auth.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\layout_item_app_usage.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\layout\\item_app_usage.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\mipmap-xhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\layout_fragment_breathing.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\layout\\fragment_breathing.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\menu_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\menu\\bottom_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\navigation_nav_graph.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\navigation\\nav_graph.xml"
+    },
+    {
+        "merged": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-merged_res-65:\\layout_fragment_mood.xml.flat",
+        "source": "C:\\Users\\AASRITH\\.gradle\\daemon\\8.4\\com.psytrak.app-main-67:\\layout\\fragment_mood.xml"
+    }
+]

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="colorBackground">#121212</color>
+    <color name="colorDivider">#424242</color>
+    <color name="colorError">#CF6679</color>
+    <color name="colorHealthy">#81C784</color>
+    <color name="colorHighConcern">#E57373</color>
+    <color name="colorMildConcern">#FFD54F</color>
+    <color name="colorModerateConcern">#FFB74D</color>
+    <color name="colorOnBackground">#FFFFFF</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorOnSecondary">#FFFFFF</color>
+    <color name="colorOnSurface">#EEEEEE</color>
+    <color name="colorPrimary">#5C6BC0</color>
+    <color name="colorPrimaryDark">#3949AB</color>
+    <color name="colorPrimaryLight">#9FA8DA</color>
+    <color name="colorSecondary">#26A69A</color>
+    <color name="colorSecondaryText">#BDBDBD</color>
+    <color name="colorSuccess">#43A047</color>
+    <color name="colorSurface">#1E1E1E</color>
+    <color name="colorWarning">#FB8C00</color>
+    <style name="Theme.PsyTrak" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorSecondary</item>
+        <item name="colorSecondary">@color/colorSecondary</item>
+        <item name="android:colorBackground">@color/colorBackground</item>
+        <item name="colorSurface">@color/colorSurface</item>
+        <item name="colorError">@color/colorError</item>
+        <item name="android:windowBackground">@color/colorBackground</item>
+        <item name="android:statusBarColor" ns1:targetApi="l">@color/colorPrimaryDark</item>
+        <item name="android:navigationBarColor">@color/colorBackground</item>
+    </style>
+    <style name="Theme.PsyTrak.Splash" parent="Theme.PsyTrak">
+        <item name="android:windowBackground">@color/colorPrimary</item>
+        <item name="android:statusBarColor">@color/colorPrimary</item>
+        <item name="android:navigationBarColor">@color/colorPrimary</item>
+    </style>
+</resources>

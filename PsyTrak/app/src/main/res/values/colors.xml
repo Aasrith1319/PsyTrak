@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Colors - Deep Purple/Indigo -->
+    <color name="colorPrimary">#7C4DFF</color>
+    <color name="colorPrimaryDark">#651FFF</color>
+    <color name="colorPrimaryLight">#B388FF</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+
+    <!-- Secondary - Teal Accent -->
+    <color name="colorSecondary">#00E5FF</color>
+    <color name="colorOnSecondary">#000000</color>
+
+    <!-- Background & Surface - Dark -->
+    <color name="colorBackground">#0D1117</color>
+    <color name="colorSurface">#161B22</color>
+    <color name="colorSurfaceElevated">#1C2333</color>
+    <color name="colorOnBackground">#F0F6FC</color>
+    <color name="colorOnSurface">#F0F6FC</color>
+
+    <!-- Text -->
+    <color name="colorSecondaryText">#8B949E</color>
+    <color name="colorDivider">#21262D</color>
+
+    <!-- Semantic -->
+    <color name="colorError">#FF5252</color>
+    <color name="colorSuccess">#00E676</color>
+    <color name="colorWarning">#FFAB40</color>
+
+    <!-- Risk Level Colors -->
+    <color name="colorHealthy">#00E676</color>
+    <color name="colorMildConcern">#FFAB40</color>
+    <color name="colorModerateConcern">#FF6E40</color>
+    <color name="colorHighConcern">#FF5252</color>
+
+    <!-- Gradient Accent Colors -->
+    <color name="gradientStart">#7C4DFF</color>
+    <color name="gradientEnd">#448AFF</color>
+    <color name="gradientWarm">#FF6E40</color>
+
+    <!-- Card Tints (dark semi-transparent) -->
+    <color name="cardTintPurple">#1A7C4DFF</color>
+    <color name="cardTintBlue">#1A448AFF</color>
+    <color name="cardTintGreen">#1A00E676</color>
+    <color name="cardTintOrange">#1AFFAB40</color>
+    <color name="cardTintRed">#1AFF5252</color>
+    <color name="cardTintCyan">#1A00E5FF</color>
+
+    <!-- Bottom Nav -->
+    <color name="bottomNavBackground">#0D1117</color>
+    <color name="bottomNavActive">#7C4DFF</color>
+    <color name="bottomNavInactive">#484F58</color>
+
+    <!-- Splash -->
+    <color name="splashStart">#1A0533</color>
+    <color name="splashEnd">#0D1117</color>
+
+    <!-- Dark Mode Background (kept for compat) -->
+    <color name="colorBackgroundDark">#0D1117</color>
+    <color name="colorSurfaceDark">#161B22</color>
+    <color name="colorOnBackgroundDark">#F0F6FC</color>
+    <color name="colorOnSurfaceDark">#F0F6FC</color>
+</resources>

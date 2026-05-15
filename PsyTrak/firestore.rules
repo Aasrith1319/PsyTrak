@@ -1,0 +1,31 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Users collection - only the authenticated user can read/write their own data
+    match /users/{userId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+
+      // Mood logs sub-collection
+      match /mood_logs/{logId} {
+        allow read, write: if request.auth != null && request.auth.uid == userId;
+      }
+
+      // Wellness history sub-collection
+      match /wellness_history/{scoreId} {
+        allow read, write: if request.auth != null && request.auth.uid == userId;
+      }
+
+      // Analytics reports sub-collection
+      match /analytics_reports/{reportId} {
+        allow read, write: if request.auth != null && request.auth.uid == userId;
+      }
+
+      // Recommendations sub-collection
+      match /recommendations/{recId} {
+        allow read, write: if request.auth != null && request.auth.uid == userId;
+      }
+    }
+  }
+}
